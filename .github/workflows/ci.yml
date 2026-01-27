@@ -17,7 +17,7 @@ jobs:
 
     steps:
     - name: Checkout Code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     - name: JDK ${{ matrix.java }} einrichten
       uses: actions/setup-java@v4
@@ -68,7 +68,7 @@ jobs:
 
     steps:
     - name: Checkout Code
-      uses: actions/checkout@v4
+      uses: actions/checkout@v6
 
     - name: JDK 17 einrichten
       uses: actions/setup-java@v4
