@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability report
+    url: https://github.com/devzoltan/J-Vault_java_V1.0/security/policy
+    about: Please report security issues privately (see SECURITY.md).
